@@ -1,0 +1,114 @@
+{
+  "artifact_id": "L03_cross-source_synthesis_20260629T155752766574+0000_1a8bbaed",
+  "layer_number": 3,
+  "layer_name": "Cross-Source Synthesis",
+  "creation_timestamp": "2026-06-29T15:57:52.766616+00:00",
+  "input_sources": [
+    {
+      "source_id": "src_20260629T155752754177+0000_example_notes",
+      "file_name": "example_notes.md",
+      "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+      "source_type": "literature",
+      "extension": ".md",
+      "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+      "user_notes": "Example literature note",
+      "processing_status": "extracted",
+      "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754552+0000_example_experiment",
+      "file_name": "example_experiment.csv",
+      "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+      "source_type": "dataset",
+      "extension": ".csv",
+      "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+      "user_notes": "Example experimental dataset",
+      "processing_status": "extracted",
+      "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754695+0000_example_simulation",
+      "file_name": "example_simulation.json",
+      "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+      "source_type": "simulation",
+      "extension": ".json",
+      "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+      "user_notes": "Example simulation output",
+      "processing_status": "extracted",
+      "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+      },
+      "processing_notes": []
+    }
+  ],
+  "output_type": "structured_scientific_artifact",
+  "summary": "Compared extracted evidence across sources.",
+  "structured_results": {
+    "summary": "Compared extracted evidence across sources.",
+    "convergent_findings": [],
+    "conflicting_findings": [],
+    "repeated_variables": [],
+    "cross_source_links": [],
+    "disagreements": [],
+    "possible_explanations_for_disagreement": [],
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nCross-Source Synthesis\n\nTEMPLATE GUIDANCE:\nIdentify convergent findings, conflicts, repeated variables, source links, disagreements, and plausible explanations for disagreement.\n\n\nSOURCE CONTENT:\n{\n  \"source_evidence\": [\n    {\n      \"source_id\": \"src_20260629T155752754177+0000_example_notes\",\n      \"source_type\": \"literature\",\n      \"claims\": [],\n      \"observations\": [\n        {\n          \"observation\": \"Prior studies suggest variable A may influence response B under condition C, but reported effect sizes vary with measurement protocol.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        },\n        {\n          \"observation\": \"Open question: whether the discrepancy is caused by sample preparation or a nonlinear threshold effect.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        }\n    "
+    }
+  },
+  "uncertainties": [
+    "LLM placeholder used; replace call_llm for domain-rich reasoning."
+  ],
+  "assumptions": [],
+  "limitations": [
+    "First working version emphasizes stable architecture over domain-specific inference."
+  ],
+  "provenance": {
+    "parent_artifact_ids": [
+      "L01_data_ingestion_20260629T155752764181+0000_b01d1550",
+      "L02_evidence_extraction_20260629T155752765386+0000_9dd80032"
+    ],
+    "llm_response": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nCross-Source Synthesis\n\nTEMPLATE GUIDANCE:\nIdentify convergent findings, conflicts, repeated variables, source links, disagreements, and plausible explanations for disagreement.\n\n\nSOURCE CONTENT:\n{\n  \"source_evidence\": [\n    {\n      \"source_id\": \"src_20260629T155752754177+0000_example_notes\",\n      \"source_type\": \"literature\",\n      \"claims\": [],\n      \"observations\": [\n        {\n          \"observation\": \"Prior studies suggest variable A may influence response B under condition C, but reported effect sizes vary with measurement protocol.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        },\n        {\n          \"observation\": \"Open question: whether the discrepancy is caused by sample preparation or a nonlinear threshold effect.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        }\n    "
+    }
+  },
+  "next_layer_inputs": {
+    "summary": "Compared extracted evidence across sources.",
+    "convergent_findings": [],
+    "conflicting_findings": [],
+    "repeated_variables": [],
+    "cross_source_links": [],
+    "disagreements": [],
+    "possible_explanations_for_disagreement": [],
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nCross-Source Synthesis\n\nTEMPLATE GUIDANCE:\nIdentify convergent findings, conflicts, repeated variables, source links, disagreements, and plausible explanations for disagreement.\n\n\nSOURCE CONTENT:\n{\n  \"source_evidence\": [\n    {\n      \"source_id\": \"src_20260629T155752754177+0000_example_notes\",\n      \"source_type\": \"literature\",\n      \"claims\": [],\n      \"observations\": [\n        {\n          \"observation\": \"Prior studies suggest variable A may influence response B under condition C, but reported effect sizes vary with measurement protocol.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        },\n        {\n          \"observation\": \"Open question: whether the discrepancy is caused by sample preparation or a nonlinear threshold effect.\",\n          \"source_id\": \"src_20260629T155752754177+0000_example_notes\"\n        }\n    "
+    }
+  },
+  "schema_validation": {
+    "valid": true,
+    "errors": []
+  }
+}

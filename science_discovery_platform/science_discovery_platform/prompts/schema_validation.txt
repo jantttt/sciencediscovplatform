@@ -1,0 +1,1 @@
+Check whether JSON follows the requested schema and contains stable fields needed by downstream layers.

@@ -1,0 +1,1 @@
+Extract visible features, labels, axes, patterns, anomalies, qualitative observations, and image metadata where possible.

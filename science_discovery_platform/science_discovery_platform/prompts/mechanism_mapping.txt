@@ -1,0 +1,1 @@
+Map candidate mechanisms as source node, target node, relationship type, evidence strength, confidence, and supporting source.

@@ -1,0 +1,117 @@
+{
+  "artifact_id": "L06_analogy_and_transfer_20260629T155752770865+0000_975cbb4a",
+  "layer_number": 6,
+  "layer_name": "Analogy and Transfer",
+  "creation_timestamp": "2026-06-29T15:57:52.770904+00:00",
+  "input_sources": [
+    {
+      "source_id": "src_20260629T155752754177+0000_example_notes",
+      "file_name": "example_notes.md",
+      "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+      "source_type": "literature",
+      "extension": ".md",
+      "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+      "user_notes": "Example literature note",
+      "processing_status": "extracted",
+      "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754552+0000_example_experiment",
+      "file_name": "example_experiment.csv",
+      "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+      "source_type": "dataset",
+      "extension": ".csv",
+      "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+      "user_notes": "Example experimental dataset",
+      "processing_status": "extracted",
+      "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754695+0000_example_simulation",
+      "file_name": "example_simulation.json",
+      "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+      "source_type": "simulation",
+      "extension": ".json",
+      "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+      "user_notes": "Example simulation output",
+      "processing_status": "extracted",
+      "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+      },
+      "processing_notes": []
+    }
+  ],
+  "output_type": "structured_scientific_artifact",
+  "summary": "Generated analogy-transfer scaffold.",
+  "structured_results": {
+    "summary": "Generated analogy-transfer scaffold.",
+    "analogies": [],
+    "transferred_mechanisms": [],
+    "external_scientific_domains": [],
+    "relevance_scores": [],
+    "risks_of_false_analogy": [],
+    "testable_implications": [],
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nAnalogy and Transfer\n\nTEMPLATE GUIDANCE:\nSuggest useful analogies from other domains; include relevance, false-analogy risk, and testable implications.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Identified initial knowledge gaps and unresolved tensions.\",\n  \"knowledge_gaps\": [\n    \"Connect a real LLM or domain rules to convert evidence into specific gaps.\"\n  ],\n  \"missing_measurements\": [],\n  \"unexplained_results\": [],\n  \"weak_assumptions\": [],\n  \"under_tested_variables\": [],\n  \"unresolved_contradictions\": [],\n  \"llm_result\": {\n    \"provider\": \"placeholder\",\n    \"model\": \"placeholder-model\",\n    \"placeholder\": true,\n    \"message\": \"Replace src.llm_client.call_llm with a real model call for richer extraction and generation.\",\n    \"prompt_preview\": \"You are an AI assistant for scientific analysis and hypothesis generation.\\nNever claim candidate hypoth"
+    }
+  },
+  "uncertainties": [
+    "LLM placeholder used; replace call_llm for domain-rich reasoning."
+  ],
+  "assumptions": [],
+  "limitations": [
+    "First working version emphasizes stable architecture over domain-specific inference."
+  ],
+  "provenance": {
+    "parent_artifact_ids": [
+      "L01_data_ingestion_20260629T155752764181+0000_b01d1550",
+      "L02_evidence_extraction_20260629T155752765386+0000_9dd80032",
+      "L03_cross-source_synthesis_20260629T155752766574+0000_1a8bbaed",
+      "L04_mechanism_mapping_20260629T155752768405+0000_d2b25b2b",
+      "L05_gap_analysis_20260629T155752769806+0000_eb4d504b"
+    ],
+    "llm_response": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nAnalogy and Transfer\n\nTEMPLATE GUIDANCE:\nSuggest useful analogies from other domains; include relevance, false-analogy risk, and testable implications.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Identified initial knowledge gaps and unresolved tensions.\",\n  \"knowledge_gaps\": [\n    \"Connect a real LLM or domain rules to convert evidence into specific gaps.\"\n  ],\n  \"missing_measurements\": [],\n  \"unexplained_results\": [],\n  \"weak_assumptions\": [],\n  \"under_tested_variables\": [],\n  \"unresolved_contradictions\": [],\n  \"llm_result\": {\n    \"provider\": \"placeholder\",\n    \"model\": \"placeholder-model\",\n    \"placeholder\": true,\n    \"message\": \"Replace src.llm_client.call_llm with a real model call for richer extraction and generation.\",\n    \"prompt_preview\": \"You are an AI assistant for scientific analysis and hypothesis generation.\\nNever claim candidate hypoth"
+    }
+  },
+  "next_layer_inputs": {
+    "summary": "Generated analogy-transfer scaffold.",
+    "analogies": [],
+    "transferred_mechanisms": [],
+    "external_scientific_domains": [],
+    "relevance_scores": [],
+    "risks_of_false_analogy": [],
+    "testable_implications": [],
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nAnalogy and Transfer\n\nTEMPLATE GUIDANCE:\nSuggest useful analogies from other domains; include relevance, false-analogy risk, and testable implications.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Identified initial knowledge gaps and unresolved tensions.\",\n  \"knowledge_gaps\": [\n    \"Connect a real LLM or domain rules to convert evidence into specific gaps.\"\n  ],\n  \"missing_measurements\": [],\n  \"unexplained_results\": [],\n  \"weak_assumptions\": [],\n  \"under_tested_variables\": [],\n  \"unresolved_contradictions\": [],\n  \"llm_result\": {\n    \"provider\": \"placeholder\",\n    \"model\": \"placeholder-model\",\n    \"placeholder\": true,\n    \"message\": \"Replace src.llm_client.call_llm with a real model call for richer extraction and generation.\",\n    \"prompt_preview\": \"You are an AI assistant for scientific analysis and hypothesis generation.\\nNever claim candidate hypoth"
+    }
+  },
+  "schema_validation": {
+    "valid": true,
+    "errors": []
+  }
+}

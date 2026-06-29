@@ -1,0 +1,1 @@
+For each hypothesis, propose experiments, simulations, reanalysis, controls, expected outcomes, rejection criteria, and statistical checks.

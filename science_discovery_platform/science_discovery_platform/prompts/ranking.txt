@@ -1,0 +1,1 @@
+Rank hypotheses by novelty, plausibility, testability, feasibility, information gain, impact, cost, artifact risk, support, and uncertainty.

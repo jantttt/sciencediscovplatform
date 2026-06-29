@@ -1,0 +1,234 @@
+{
+  "artifact_id": "L09_ranking_and_prioritization_20260629T155752785808+0000_2f143dee",
+  "layer_number": 9,
+  "layer_name": "Ranking and Prioritization",
+  "creation_timestamp": "2026-06-29T15:57:52.785867+00:00",
+  "input_sources": [
+    {
+      "source_id": "src_20260629T155752754177+0000_example_notes",
+      "file_name": "example_notes.md",
+      "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+      "source_type": "literature",
+      "extension": ".md",
+      "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+      "user_notes": "Example literature note",
+      "processing_status": "extracted",
+      "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754552+0000_example_experiment",
+      "file_name": "example_experiment.csv",
+      "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+      "source_type": "dataset",
+      "extension": ".csv",
+      "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+      "user_notes": "Example experimental dataset",
+      "processing_status": "extracted",
+      "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754695+0000_example_simulation",
+      "file_name": "example_simulation.json",
+      "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+      "source_type": "simulation",
+      "extension": ".json",
+      "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+      "user_notes": "Example simulation output",
+      "processing_status": "extracted",
+      "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+      },
+      "processing_notes": []
+    }
+  ],
+  "output_type": "structured_scientific_artifact",
+  "summary": "Ranked hypothesis placeholders across required dimensions.",
+  "structured_results": {
+    "summary": "Ranked hypothesis placeholders across required dimensions.",
+    "ranked_hypotheses": [
+      {
+        "hypothesis_id": "H1",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 1,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H2",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 2,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H3",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 3,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H4",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 4,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H5",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 5,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      }
+    ],
+    "prioritization_summary": "Use real evidence extraction to update scores.",
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nRanking and Prioritization\n\nTEMPLATE GUIDANCE:\nRank hypotheses by novelty, plausibility, testability, feasibility, information gain, impact, cost, artifact risk, support, and uncertainty.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Created falsification and testing scaffold.\",\n  \"falsification_tests\": [\n    {\n      \"hypothesis_id\": \"H1\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or magnitude fails pre-registered criterion.\"\n      ],\n      \"proposed_experiments\": [],\n      \"proposed_simulations\": [],\n      \"controls\": [],\n      \"statistical_checks\": [\n        \"Power analysis\",\n        \"Sensitivity analysis\",\n        \"Multiple-comparison control\"\n      ]\n    },\n    {\n      \"hypothesis_id\": \"H2\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or m"
+    }
+  },
+  "uncertainties": [
+    "LLM placeholder used; replace call_llm for domain-rich reasoning."
+  ],
+  "assumptions": [],
+  "limitations": [
+    "First working version emphasizes stable architecture over domain-specific inference."
+  ],
+  "provenance": {
+    "parent_artifact_ids": [
+      "L01_data_ingestion_20260629T155752764181+0000_b01d1550",
+      "L02_evidence_extraction_20260629T155752765386+0000_9dd80032",
+      "L03_cross-source_synthesis_20260629T155752766574+0000_1a8bbaed",
+      "L04_mechanism_mapping_20260629T155752768405+0000_d2b25b2b",
+      "L05_gap_analysis_20260629T155752769806+0000_eb4d504b",
+      "L06_analogy_and_transfer_20260629T155752770865+0000_975cbb4a",
+      "L07_hypothesis_generation_20260629T155752772574+0000_f9c96abf",
+      "L08_falsification_and_testing_20260629T155752776542+0000_68f84326"
+    ],
+    "llm_response": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nRanking and Prioritization\n\nTEMPLATE GUIDANCE:\nRank hypotheses by novelty, plausibility, testability, feasibility, information gain, impact, cost, artifact risk, support, and uncertainty.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Created falsification and testing scaffold.\",\n  \"falsification_tests\": [\n    {\n      \"hypothesis_id\": \"H1\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or magnitude fails pre-registered criterion.\"\n      ],\n      \"proposed_experiments\": [],\n      \"proposed_simulations\": [],\n      \"controls\": [],\n      \"statistical_checks\": [\n        \"Power analysis\",\n        \"Sensitivity analysis\",\n        \"Multiple-comparison control\"\n      ]\n    },\n    {\n      \"hypothesis_id\": \"H2\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or m"
+    }
+  },
+  "next_layer_inputs": {
+    "summary": "Ranked hypothesis placeholders across required dimensions.",
+    "ranked_hypotheses": [
+      {
+        "hypothesis_id": "H1",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 1,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H2",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 2,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H3",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 3,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H4",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 4,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      },
+      {
+        "hypothesis_id": "H5",
+        "novelty": 3,
+        "plausibility": 3,
+        "testability": 4,
+        "feasibility": 4,
+        "expected_information_gain": 4,
+        "scientific_impact": 3,
+        "artifact_risk": 3,
+        "priority_rank": 5,
+        "score_rationale": "Placeholder scoring; replace with domain-informed ranking."
+      }
+    ],
+    "prioritization_summary": "Use real evidence extraction to update scores.",
+    "llm_result": {
+      "provider": "placeholder",
+      "model": "placeholder-model",
+      "placeholder": true,
+      "message": "Replace src.llm_client.call_llm with a real model call for richer extraction and generation.",
+      "prompt_preview": "You are an AI assistant for scientific analysis and hypothesis generation.\nNever claim candidate hypotheses are true. Separate observed evidence, extracted claims,\nmodel outputs, inferred mechanisms, speculative hypotheses, and validation steps.\nPreserve source provenance and uncertainty. Avoid hallucinated citations.\n\nTEN-LAYER WORKFLOW STAGE:\nRanking and Prioritization\n\nTEMPLATE GUIDANCE:\nRank hypotheses by novelty, plausibility, testability, feasibility, information gain, impact, cost, artifact risk, support, and uncertainty.\n\n\nSOURCE CONTENT:\n{\n  \"summary\": \"Created falsification and testing scaffold.\",\n  \"falsification_tests\": [\n    {\n      \"hypothesis_id\": \"H1\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or magnitude fails pre-registered criterion.\"\n      ],\n      \"proposed_experiments\": [],\n      \"proposed_simulations\": [],\n      \"controls\": [],\n      \"statistical_checks\": [\n        \"Power analysis\",\n        \"Sensitivity analysis\",\n        \"Multiple-comparison control\"\n      ]\n    },\n    {\n      \"hypothesis_id\": \"H2\",\n      \"falsification_tests\": [\n        \"Define a measurable prediction; reject if effect direction or m"
+    }
+  },
+  "schema_validation": {
+    "valid": true,
+    "errors": []
+  }
+}

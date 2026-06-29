@@ -1,0 +1,1 @@
+Generate novel, testable, falsifiable candidate hypotheses with rationale, evidence, predictions, variables, assumptions, and source links.

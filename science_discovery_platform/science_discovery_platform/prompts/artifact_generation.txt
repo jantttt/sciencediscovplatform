@@ -1,0 +1,1 @@
+Return Markdown and JSON compatible with the layer schema. Include provenance, uncertainty, assumptions, limitations, and next-layer inputs.

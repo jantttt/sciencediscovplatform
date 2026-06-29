@@ -1,0 +1,1 @@
+Extract claims, methods, findings, assumptions, limitations, citations, open questions. Separate observed facts from interpretations and speculation.

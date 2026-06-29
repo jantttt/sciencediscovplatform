@@ -1,0 +1,1 @@
+Suggest useful analogies from other domains; include relevance, false-analogy risk, and testable implications.

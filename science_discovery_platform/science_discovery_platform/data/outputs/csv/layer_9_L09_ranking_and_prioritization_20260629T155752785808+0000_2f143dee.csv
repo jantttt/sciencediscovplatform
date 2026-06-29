@@ -1,0 +1,6 @@
+hypothesis_id,novelty,plausibility,testability,feasibility,expected_information_gain,scientific_impact,artifact_risk,priority_rank,score_rationale
+H1,3,3,4,4,4,3,3,1,Placeholder scoring; replace with domain-informed ranking.
+H2,3,3,4,4,4,3,3,2,Placeholder scoring; replace with domain-informed ranking.
+H3,3,3,4,4,4,3,3,3,Placeholder scoring; replace with domain-informed ranking.
+H4,3,3,4,4,4,3,3,4,Placeholder scoring; replace with domain-informed ranking.
+H5,3,3,4,4,4,3,3,5,Placeholder scoring; replace with domain-informed ranking.

@@ -1,0 +1,1 @@
+{"model":"toy threshold model","parameters":{"k":[0.1,0.5,1.0],"threshold":1.5},"result":"B increases sharply when A exceeds threshold","assumptions":["well-mixed system","constant noise"]}

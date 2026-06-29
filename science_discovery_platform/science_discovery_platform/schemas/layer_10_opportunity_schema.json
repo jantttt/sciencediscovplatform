@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Layer 10 opportunity artifact",
+  "type": "object",
+  "required": [
+    "artifact_id",
+    "layer_number",
+    "layer_name",
+    "creation_timestamp",
+    "input_sources",
+    "output_type",
+    "summary",
+    "structured_results",
+    "uncertainties",
+    "assumptions",
+    "limitations",
+    "provenance",
+    "next_layer_inputs"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string"
+    },
+    "layer_number": {
+      "type": "integer"
+    },
+    "layer_name": {
+      "type": "string"
+    },
+    "creation_timestamp": {
+      "type": "string"
+    },
+    "input_sources": {
+      "type": "array"
+    },
+    "output_type": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "structured_results": {
+      "type": "object"
+    },
+    "uncertainties": {
+      "type": "array"
+    },
+    "assumptions": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "next_layer_inputs": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,462 @@
+{
+  "artifact_id": "L01_data_ingestion_20260629T155752764181+0000_b01d1550",
+  "layer_number": 1,
+  "layer_name": "Data Ingestion",
+  "creation_timestamp": "2026-06-29T15:57:52.764239+00:00",
+  "input_sources": [
+    {
+      "source_id": "src_20260629T155752754177+0000_example_notes",
+      "file_name": "example_notes.md",
+      "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+      "source_type": "literature",
+      "extension": ".md",
+      "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+      "user_notes": "Example literature note",
+      "processing_status": "extracted",
+      "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754552+0000_example_experiment",
+      "file_name": "example_experiment.csv",
+      "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+      "source_type": "dataset",
+      "extension": ".csv",
+      "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+      "user_notes": "Example experimental dataset",
+      "processing_status": "extracted",
+      "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+      },
+      "processing_notes": []
+    },
+    {
+      "source_id": "src_20260629T155752754695+0000_example_simulation",
+      "file_name": "example_simulation.json",
+      "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+      "source_type": "simulation",
+      "extension": ".json",
+      "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+      "user_notes": "Example simulation output",
+      "processing_status": "extracted",
+      "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+      "provenance": {
+        "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+      },
+      "processing_notes": []
+    }
+  ],
+  "output_type": "structured_scientific_artifact",
+  "summary": "Registered and extracted 3 scientific input source(s).",
+  "structured_results": {
+    "data_inventory": [
+      {
+        "source_id": "src_20260629T155752754177+0000_example_notes",
+        "file_name": "example_notes.md",
+        "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "source_type": "literature",
+        "extension": ".md",
+        "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+        "user_notes": "Example literature note",
+        "processing_status": "extracted",
+        "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+          "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+        },
+        "processing_notes": []
+      },
+      {
+        "source_id": "src_20260629T155752754552+0000_example_experiment",
+        "file_name": "example_experiment.csv",
+        "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "source_type": "dataset",
+        "extension": ".csv",
+        "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+        "user_notes": "Example experimental dataset",
+        "processing_status": "extracted",
+        "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+          "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+        },
+        "processing_notes": []
+      },
+      {
+        "source_id": "src_20260629T155752754695+0000_example_simulation",
+        "file_name": "example_simulation.json",
+        "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "source_type": "simulation",
+        "extension": ".json",
+        "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+        "user_notes": "Example simulation output",
+        "processing_status": "extracted",
+        "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+          "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+        },
+        "processing_notes": []
+      }
+    ],
+    "extracted_source_count": 3,
+    "sources_with_content": [
+      {
+        "source_id": "src_20260629T155752754177+0000_example_notes",
+        "file_name": "example_notes.md",
+        "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "source_type": "literature",
+        "extension": ".md",
+        "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+        "user_notes": "Example literature note",
+        "processing_status": "extracted",
+        "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+          "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+        },
+        "processing_notes": [],
+        "content": "# Example literature note\nPrior studies suggest variable A may influence response B under condition C, but reported effect sizes vary with measurement protocol.\nOpen question: whether the discrepancy is caused by sample preparation or a nonlinear threshold effect.\n"
+      },
+      {
+        "source_id": "src_20260629T155752754552+0000_example_experiment",
+        "file_name": "example_experiment.csv",
+        "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "source_type": "dataset",
+        "extension": ".csv",
+        "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+        "user_notes": "Example experimental dataset",
+        "processing_status": "extracted",
+        "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+          "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+        },
+        "processing_notes": [],
+        "content": {
+          "shape": [
+            4,
+            4
+          ],
+          "columns": [
+            "condition",
+            "A",
+            "B",
+            "replicate"
+          ],
+          "dtypes": {
+            "condition": "object",
+            "A": "float64",
+            "B": "float64",
+            "replicate": "int64"
+          },
+          "missing_values": {
+            "condition": 0,
+            "A": 0,
+            "B": 0,
+            "replicate": 0
+          },
+          "numeric_describe": {
+            "A": {
+              "count": 4.0,
+              "mean": 1.575,
+              "std": 0.6130524719249841,
+              "min": 1.0,
+              "25%": 1.0750000000000002,
+              "50%": 1.55,
+              "75%": 2.05,
+              "max": 2.2
+            },
+            "B": {
+              "count": 4.0,
+              "mean": 3.325,
+              "std": 1.4818344486930155,
+              "min": 2.0,
+              "25%": 2.075,
+              "50%": 3.25,
+              "75%": 4.5,
+              "max": 4.8
+            },
+            "replicate": {
+              "count": 4.0,
+              "mean": 1.5,
+              "std": 0.5773502691896257,
+              "min": 1.0,
+              "25%": 1.0,
+              "50%": 1.5,
+              "75%": 2.0,
+              "max": 2.0
+            }
+          },
+          "correlations": {
+            "A": {
+              "A": 1.0,
+              "B": 0.9953,
+              "replicate": 0.1413
+            },
+            "B": {
+              "A": 0.9953,
+              "B": 1.0,
+              "replicate": 0.0584
+            },
+            "replicate": {
+              "A": 0.1413,
+              "B": 0.0584,
+              "replicate": 1.0
+            }
+          },
+          "sample_rows": [
+            {
+              "condition": "control",
+              "A": 1.0,
+              "B": 2.1,
+              "replicate": 1
+            },
+            {
+              "condition": "control",
+              "A": 1.1,
+              "B": 2.0,
+              "replicate": 2
+            },
+            {
+              "condition": "treated",
+              "A": 2.0,
+              "B": 4.4,
+              "replicate": 1
+            },
+            {
+              "condition": "treated",
+              "A": 2.2,
+              "B": 4.8,
+              "replicate": 2
+            }
+          ]
+        }
+      },
+      {
+        "source_id": "src_20260629T155752754695+0000_example_simulation",
+        "file_name": "example_simulation.json",
+        "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "source_type": "simulation",
+        "extension": ".json",
+        "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+        "user_notes": "Example simulation output",
+        "processing_status": "extracted",
+        "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+          "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+        },
+        "processing_notes": [],
+        "content": {
+          "model": "toy threshold model",
+          "parameters": {
+            "k": [
+              0.1,
+              0.5,
+              1.0
+            ],
+            "threshold": 1.5
+          },
+          "result": "B increases sharply when A exceeds threshold",
+          "assumptions": [
+            "well-mixed system",
+            "constant noise"
+          ]
+        }
+      }
+    ]
+  },
+  "uncertainties": [],
+  "assumptions": [],
+  "limitations": [
+    "Text extraction quality depends on source format and OCR availability.",
+    "Visual semantic extraction is intentionally basic until connected to a vision model."
+  ],
+  "provenance": {
+    "source_ids": [
+      "src_20260629T155752754177+0000_example_notes",
+      "src_20260629T155752754552+0000_example_experiment",
+      "src_20260629T155752754695+0000_example_simulation"
+    ]
+  },
+  "next_layer_inputs": {
+    "sources_with_content": [
+      {
+        "source_id": "src_20260629T155752754177+0000_example_notes",
+        "file_name": "example_notes.md",
+        "path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+        "source_type": "literature",
+        "extension": ".md",
+        "upload_timestamp": "2026-06-29T15:57:52.754209+00:00",
+        "user_notes": "Example literature note",
+        "processing_status": "extracted",
+        "sha256": "6cf2ed9a53c5f0fa1f0b47566a050061cfcab32e4d53dc581b850ae735439c48",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md",
+          "registered_path": "/mnt/data/science_discovery_platform/data/literature/example_notes.md"
+        },
+        "processing_notes": [],
+        "content": "# Example literature note\nPrior studies suggest variable A may influence response B under condition C, but reported effect sizes vary with measurement protocol.\nOpen question: whether the discrepancy is caused by sample preparation or a nonlinear threshold effect.\n"
+      },
+      {
+        "source_id": "src_20260629T155752754552+0000_example_experiment",
+        "file_name": "example_experiment.csv",
+        "path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+        "source_type": "dataset",
+        "extension": ".csv",
+        "upload_timestamp": "2026-06-29T15:57:52.754564+00:00",
+        "user_notes": "Example experimental dataset",
+        "processing_status": "extracted",
+        "sha256": "d6be27fd539a1eba7c5c92222a3965c15fb498f4b40b50b4892e70b9886b741a",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv",
+          "registered_path": "/mnt/data/science_discovery_platform/data/datasets/example_experiment.csv"
+        },
+        "processing_notes": [],
+        "content": {
+          "shape": [
+            4,
+            4
+          ],
+          "columns": [
+            "condition",
+            "A",
+            "B",
+            "replicate"
+          ],
+          "dtypes": {
+            "condition": "object",
+            "A": "float64",
+            "B": "float64",
+            "replicate": "int64"
+          },
+          "missing_values": {
+            "condition": 0,
+            "A": 0,
+            "B": 0,
+            "replicate": 0
+          },
+          "numeric_describe": {
+            "A": {
+              "count": 4.0,
+              "mean": 1.575,
+              "std": 0.6130524719249841,
+              "min": 1.0,
+              "25%": 1.0750000000000002,
+              "50%": 1.55,
+              "75%": 2.05,
+              "max": 2.2
+            },
+            "B": {
+              "count": 4.0,
+              "mean": 3.325,
+              "std": 1.4818344486930155,
+              "min": 2.0,
+              "25%": 2.075,
+              "50%": 3.25,
+              "75%": 4.5,
+              "max": 4.8
+            },
+            "replicate": {
+              "count": 4.0,
+              "mean": 1.5,
+              "std": 0.5773502691896257,
+              "min": 1.0,
+              "25%": 1.0,
+              "50%": 1.5,
+              "75%": 2.0,
+              "max": 2.0
+            }
+          },
+          "correlations": {
+            "A": {
+              "A": 1.0,
+              "B": 0.9953,
+              "replicate": 0.1413
+            },
+            "B": {
+              "A": 0.9953,
+              "B": 1.0,
+              "replicate": 0.0584
+            },
+            "replicate": {
+              "A": 0.1413,
+              "B": 0.0584,
+              "replicate": 1.0
+            }
+          },
+          "sample_rows": [
+            {
+              "condition": "control",
+              "A": 1.0,
+              "B": 2.1,
+              "replicate": 1
+            },
+            {
+              "condition": "control",
+              "A": 1.1,
+              "B": 2.0,
+              "replicate": 2
+            },
+            {
+              "condition": "treated",
+              "A": 2.0,
+              "B": 4.4,
+              "replicate": 1
+            },
+            {
+              "condition": "treated",
+              "A": 2.2,
+              "B": 4.8,
+              "replicate": 2
+            }
+          ]
+        }
+      },
+      {
+        "source_id": "src_20260629T155752754695+0000_example_simulation",
+        "file_name": "example_simulation.json",
+        "path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+        "source_type": "simulation",
+        "extension": ".json",
+        "upload_timestamp": "2026-06-29T15:57:52.754701+00:00",
+        "user_notes": "Example simulation output",
+        "processing_status": "extracted",
+        "sha256": "0b383e93b089402fd431ef81a535f301eaeaf9d38b5788fde23a79f05f596c2b",
+        "provenance": {
+          "original_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json",
+          "registered_path": "/mnt/data/science_discovery_platform/data/simulations/example_simulation.json"
+        },
+        "processing_notes": [],
+        "content": {
+          "model": "toy threshold model",
+          "parameters": {
+            "k": [
+              0.1,
+              0.5,
+              1.0
+            ],
+            "threshold": 1.5
+          },
+          "result": "B increases sharply when A exceeds threshold",
+          "assumptions": [
+            "well-mixed system",
+            "constant noise"
+          ]
+        }
+      }
+    ]
+  },
+  "schema_validation": {
+    "valid": true,
+    "errors": []
+  }
+}
